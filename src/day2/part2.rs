@@ -23,7 +23,6 @@ pub fn solve(input: &str) -> u32{
         }
     }
 
-    let yor: Vec<char> = rearrange_str.chars().collect();
     let mut total = 0_u32;
     let mut distance = 0;
 
