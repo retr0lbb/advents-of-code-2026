@@ -20,17 +20,14 @@ fn check_square_tree(distance: usize, tree_cords: &Coordinates, arr: &Vec<Coordi
 
 
     if !arr.contains(&right_tree_coords){
-        println!("NAO CONTEM ARVORE A DIREITA");
         return false
     }
 
     if !arr.contains(&bottom_tree_coords){
-        println!("NAO CONTEM ARVORE PARA BAIXO");
         return false
     }
 
     if !arr.contains(&bottom_right_tree_cords){
-        println!("NAO CONTEM ARVORE A DIAGONAL");
         return false
     }
 
@@ -71,8 +68,6 @@ pub fn solve(input: &str) -> u32{
 
     for tree in &tree_arr{
         let same_row_trees = get_same_row_trees(tree, &tree_arr);
-
-        println!("SAME ROW TREES {:?}", same_row_trees);
 
         for same_row_tree in &same_row_trees{
 

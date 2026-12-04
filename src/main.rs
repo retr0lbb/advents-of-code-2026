@@ -19,5 +19,7 @@ fn main()-> Result<(), Box<dyn Error>> {
 
     let input_day3 = read_input_text(Path::new("./src/day3/input.txt"))?;
     println!("Dia 3 Parte 1: {}", day3::part1::solve(&input_day3));
+    println!("Dia 3 Parte 2: {}", day3::part2::solve(&input_day3));
+
     Ok(())
 }
