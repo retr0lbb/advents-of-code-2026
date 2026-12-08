@@ -34,7 +34,6 @@ fn resolve_commands(command_chain: Vec<&&str>)-> u32{
         }
     }
 
-    println!("RESULT :{}", result_str);
 
     return result_str.parse::<u32>().expect("result are unparsable");
 }
@@ -47,7 +46,6 @@ pub fn solve(input: &str) -> u32{
         .collect();
 
 
-
     let mut unique_results: HashSet<u32> = HashSet::new();
     for a_command in &keys{
         for b_command in &keys{
@@ -57,7 +55,6 @@ pub fn solve(input: &str) -> u32{
                 chain_of_commands.push(b_command);
                 chain_of_commands.push(c_command);
 
-                println!("CADEIA DE COMANDOS {:?}", chain_of_commands);
                 let value = resolve_commands(chain_of_commands);
 
                 unique_results.insert(value);
