@@ -5,6 +5,7 @@ use crate::lib::read_input_text::read_input_text;
 mod day1;
 mod day2;
 mod day3;
+mod day4;
 
 mod lib;
 
@@ -20,6 +21,9 @@ fn main()-> Result<(), Box<dyn Error>> {
     let input_day3 = read_input_text(Path::new("./src/day3/input.txt"))?;
     println!("Dia 3 Parte 1: {}", day3::part1::solve(&input_day3));
     println!("Dia 3 Parte 2: {}", day3::part2::solve(&input_day3));
-
+    
+    let input_day4 = read_input_text(Path::new("./src/day4/input.txt"))?;
+    println!("Dia 4 Parte 1: {}", day4::part1::solve(&input_day4));
+    println!("Dia 4 Parte 2: {}", day4::part2::solve(&input_day4));
     Ok(())
 }
