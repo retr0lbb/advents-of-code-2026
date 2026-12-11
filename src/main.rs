@@ -9,6 +9,7 @@ mod day4;
 mod day5;
 mod day6;
 mod day7;
+mod day8;
 
 mod lib;
 
@@ -40,6 +41,11 @@ fn main()-> Result<(), Box<dyn Error>> {
     let input_day7 = read_input_text(Path::new("./src/day7/input.txt"))?;
     println!("Dia 7 Parte 1: {}", day7::part1::solve(&input_day7));
     println!("Dia 7 Parte 2: {}", day7::part2::solve(&input_day7));
+
+    let input_day8 = read_input_text(Path::new("./src/day8/input.txt"))?;
+    println!("Dia 8 Parte 1: {}", day8::part1::solve(&input_day8));
+    println!("Dia 8 Parte 2: {}", day8::part2::solve(&input_day8));
+
 
 
     Ok(())
