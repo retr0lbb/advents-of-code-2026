@@ -36,7 +36,6 @@ pub fn solve(input: &str) -> String{
         let pedaco: String = passwd[start_index..start_index+step].chars().rev().collect(); 
         
 
-        println!("PASSWORD ANEXADO {pedaco}, PEGO {step}");
         passwd.push_str(&pedaco);
 
         step += 1
